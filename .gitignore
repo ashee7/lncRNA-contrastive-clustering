@@ -10,3 +10,6 @@ autoencoder/**/refined_embeddings_all.csv
 *.npz
 *.pt
 *.pth
+autoencoder/**/cosine_similarity_matrix.csv
+autoencoder/**/pair_features.csv
+autoencoder/**/refined_embeddings_all.csv
