@@ -1,0 +1,13 @@
+{
+  "silhouette": 0.25385080353794875,
+  "n_clusters": 448,
+  "n_total": 5671,
+  "n_noise": 0,
+  "cluster_size_stats_nonnoise": {
+    "min": 1,
+    "max": 130,
+    "mean": 12.658482142857142,
+    "median": 9.0
+  },
+  "sizes_csv": "contrastive_out2/clustering/affinity_propagation_out/sweep/damping=0.9_preference=None/cluster_sizes.csv"
+}

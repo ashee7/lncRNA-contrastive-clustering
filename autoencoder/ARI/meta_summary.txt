@@ -1,0 +1,21 @@
+Mode: explicit CSV comparison (--compare-csvs)
+CSV files:
+  clustering/affinity_propagation_out: HepG2_contrastive/seed0/clustering/affinity_propagation_out/best/cluster_labels.csv
+  clustering/affinity_propagation_out#2: HepG2_contrastive/seed12/clustering/affinity_propagation_out/best/cluster_labels.csv
+  clustering/affinity_propagation_out#3: HepG2_contrastive/seed42/clustering/affinity_propagation_out/best/cluster_labels.csv
+  clustering/affinity_propagation_out#4: contrastive_out1/clustering/affinity_propagation_out/best/cluster_labels.csv
+  clustering/affinity_propagation_out#5: contrastive_out2/clustering/affinity_propagation_out/best/cluster_labels.csv
+  clustering/affinity_propagation_out#6: contrastive_out3/clustering/affinity_propagation_out/best/cluster_labels.csv
+Runs discovered (6): clustering/affinity_propagation_out, clustering/affinity_propagation_out#2, clustering/affinity_propagation_out#3, clustering/affinity_propagation_out#4, clustering/affinity_propagation_out#5, clustering/affinity_propagation_out#6
+Note: Items with cluster label -1 were excluded prior to comparison.
+Output files:
+ - ARI/pairwise_ari_matrix.csv
+ - ARI/pairwise_ari_long.csv
+
+Transcript counts per run (after excluding -1):
+  clustering/affinity_propagation_out: 6057
+  clustering/affinity_propagation_out#2: 6057
+  clustering/affinity_propagation_out#3: 6057
+  clustering/affinity_propagation_out#4: 5671
+  clustering/affinity_propagation_out#5: 5671
+  clustering/affinity_propagation_out#6: 5671

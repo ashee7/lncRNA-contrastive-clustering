@@ -1,0 +1,13 @@
+{
+  "silhouette": 0.024301293162676964,
+  "n_clusters": 4,
+  "n_total": 5671,
+  "n_noise": 0,
+  "cluster_size_stats_nonnoise": {
+    "min": 845,
+    "max": 2403,
+    "mean": 1417.75,
+    "median": 1211.5
+  },
+  "sizes_csv": "contrastive_out2/clustering/gmm_out/sweep/n_components=4_covariance_type=tied/cluster_sizes.csv"
+}

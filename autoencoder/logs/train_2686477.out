@@ -1,0 +1,14 @@
+{
+  "mode": "sweep",
+  "outdir": "HepG2_contrastive/genuine-darling-5/clustering/affinity_propagation_out",
+  "best": {
+    "params": {
+      "damping": 0.94,
+      "preference": null
+    },
+    "dir": "HepG2_contrastive/genuine-darling-5/clustering/affinity_propagation_out/sweep/damping_params",
+    "silhouette": 0.21253186910288638,
+    "n_noise": 0,
+    "n_clusters": 445
+  }
+}

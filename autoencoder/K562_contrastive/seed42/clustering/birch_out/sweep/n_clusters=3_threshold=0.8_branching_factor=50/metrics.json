@@ -1,0 +1,13 @@
+{
+  "silhouette": 0.018315281464673958,
+  "n_clusters": 3,
+  "n_total": 5671,
+  "n_noise": 0,
+  "cluster_size_stats_nonnoise": {
+    "min": 1085,
+    "max": 3476,
+    "mean": 1890.3333333333333,
+    "median": 1110.0
+  },
+  "sizes_csv": "contrastive_out2/clustering/birch_out/sweep/n_clusters=3_threshold=0.8_branching_factor=50/cluster_sizes.csv"
+}

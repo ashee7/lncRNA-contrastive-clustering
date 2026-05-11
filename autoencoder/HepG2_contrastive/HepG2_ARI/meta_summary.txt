@@ -1,0 +1,15 @@
+Mode: explicit CSV comparison (--compare-csvs)
+CSV files:
+  clustering/affinity_propagation_out: HepG2_contrastive/unique-sweep-9/clustering/affinity_propagation_out/best/cluster_labels.csv
+  clustering/affinity_propagation_out#2: HepG2_contrastive/genuine-darling-5/clustering/affinity_propagation_out/best/cluster_labels.csv
+  clustering/affinity_propagation_out#3: HepG2_contrastive/beautiful-darling-4/clustering/affinity_propagation_out/best/cluster_labels.csv
+Runs discovered (3): clustering/affinity_propagation_out, clustering/affinity_propagation_out#2, clustering/affinity_propagation_out#3
+Note: Items with cluster label -1 were excluded prior to comparison.
+Output files:
+ - HepG2_ARI/pairwise_ari_matrix.csv
+ - HepG2_ARI/pairwise_ari_long.csv
+
+Transcript counts per run (after excluding -1):
+  clustering/affinity_propagation_out: 6057
+  clustering/affinity_propagation_out#2: 6057
+  clustering/affinity_propagation_out#3: 6057

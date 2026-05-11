@@ -1,0 +1,41 @@
+{
+  "best": {
+    "epoch": 35,
+    "monitor": "val_top1_acc",
+    "value": 0.7076271176338196
+  },
+  "best_metrics": {
+    "train": {
+      "loss": 0.669282678514719,
+      "pos_sim": 0.7019015625119209,
+      "neg_sim_all": -0.001858879957580939,
+      "gap": 0.7037604424695019,
+      "top1_acc": 1.0,
+      "denom_retrieval": 4262.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    "val": {
+      "loss": NaN,
+      "pos_sim": NaN,
+      "neg_sim_all": NaN,
+      "gap": NaN,
+      "top1_acc": 0.7076271176338196,
+      "denom_retrieval": 1180.0,
+      "recall@5": 0.7440677881240845,
+      "recall@10": 0.7559322118759155
+    },
+    "test": {
+      "loss": NaN,
+      "pos_sim": NaN,
+      "neg_sim_all": NaN,
+      "gap": NaN,
+      "top1_acc": 0.7138211131095886,
+      "denom_retrieval": 615.0,
+      "recall@5": 0.7430894374847412,
+      "recall@10": 0.7544715404510498
+    }
+  },
+  "final_epoch": 44,
+  "labels_missing_fraction": 0.0
+}

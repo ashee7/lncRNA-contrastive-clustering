@@ -1,0 +1,4 @@
+,clustering/affinity_propagation_out,clustering/affinity_propagation_out#2,clustering/affinity_propagation_out#3
+clustering/affinity_propagation_out,1.000000,0.830362,0.822423
+clustering/affinity_propagation_out#2,0.830362,1.000000,0.841001
+clustering/affinity_propagation_out#3,0.822423,0.841001,1.000000

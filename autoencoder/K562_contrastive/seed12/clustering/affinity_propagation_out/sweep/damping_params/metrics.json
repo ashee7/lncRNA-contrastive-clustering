@@ -1,0 +1,13 @@
+{
+  "silhouette": 0.27460025658791226,
+  "n_clusters": 431,
+  "n_total": 5671,
+  "n_noise": 0,
+  "cluster_size_stats_nonnoise": {
+    "min": 1,
+    "max": 127,
+    "mean": 13.157772621809745,
+    "median": 10.0
+  },
+  "sizes_csv": "K562_contrastive/seed12/clustering/affinity_propagation_out/sweep/damping_params/cluster_sizes.csv"
+}

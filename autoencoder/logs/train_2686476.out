@@ -1,0 +1,14 @@
+{
+  "mode": "sweep",
+  "outdir": "HepG2_contrastive/unique-sweep-9/clustering/affinity_propagation_out",
+  "best": {
+    "params": {
+      "damping": 0.82,
+      "preference": null
+    },
+    "dir": "HepG2_contrastive/unique-sweep-9/clustering/affinity_propagation_out/sweep/damping_params",
+    "silhouette": 0.20716872974798523,
+    "n_noise": 0,
+    "n_clusters": 426
+  }
+}

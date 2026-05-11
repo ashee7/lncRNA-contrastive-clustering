@@ -1,0 +1,8 @@
+/home/pi/mahajana/miniconda3/envs/env2/lib/python3.10/site-packages/sklearn/cluster/_affinity_propagation.py:140: ConvergenceWarning: Affinity propagation did not converge, this model may return degenerate cluster centers and labels.
+  warnings.warn(
+/home/pi/mahajana/miniconda3/envs/env2/lib/python3.10/site-packages/sklearn/cluster/_affinity_propagation.py:140: ConvergenceWarning: Affinity propagation did not converge, this model may return degenerate cluster centers and labels.
+  warnings.warn(
+/home/pi/mahajana/miniconda3/envs/env2/lib/python3.10/site-packages/sklearn/cluster/_affinity_propagation.py:140: ConvergenceWarning: Affinity propagation did not converge, this model may return degenerate cluster centers and labels.
+  warnings.warn(
+/home/pi/mahajana/miniconda3/envs/env2/lib/python3.10/site-packages/sklearn/cluster/_affinity_propagation.py:140: ConvergenceWarning: Affinity propagation did not converge, this model may return degenerate cluster centers and labels.
+  warnings.warn(

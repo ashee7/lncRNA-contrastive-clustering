@@ -1,0 +1,13 @@
+{
+  "silhouette": 0.08446881838491949,
+  "n_clusters": 3,
+  "n_total": 5671,
+  "n_noise": 108,
+  "cluster_size_stats_nonnoise": {
+    "min": 5,
+    "max": 5550,
+    "mean": 1854.3333333333333,
+    "median": 8.0
+  },
+  "sizes_csv": "contrastive_out2/clustering/dbscan_out/cluster_sizes.csv"
+}

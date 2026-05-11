@@ -1,0 +1,4 @@
+,affinity_propagation_out_CL_seed0,affinity_propagation_out_CL_seed42,affinity_propagation_out_CL_seed12
+affinity_propagation_out_CL_seed0,1.000000,0.808546,0.815084
+affinity_propagation_out_CL_seed42,0.808546,1.000000,0.791140
+affinity_propagation_out_CL_seed12,0.815084,0.791140,1.000000

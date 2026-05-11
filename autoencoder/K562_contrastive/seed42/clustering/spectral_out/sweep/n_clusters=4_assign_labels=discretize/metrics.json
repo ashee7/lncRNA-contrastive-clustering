@@ -1,0 +1,13 @@
+{
+  "silhouette": 0.013438692466786377,
+  "n_clusters": 4,
+  "n_total": 5671,
+  "n_noise": 0,
+  "cluster_size_stats_nonnoise": {
+    "min": 868,
+    "max": 2614,
+    "mean": 1417.75,
+    "median": 1094.5
+  },
+  "sizes_csv": "contrastive_out2/clustering/spectral_out/sweep/n_clusters=4_assign_labels=discretize/cluster_sizes.csv"
+}

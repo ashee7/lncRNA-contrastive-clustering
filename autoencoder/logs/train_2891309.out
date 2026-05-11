@@ -1,0 +1,14 @@
+{
+  "mode": "sweep",
+  "outdir": "K562_contrastive/clustering/affinity_propagation_out",
+  "best": {
+    "params": {
+      "damping": 0.5,
+      "preference": null
+    },
+    "dir": "K562_contrastive/clustering/affinity_propagation_out/sweep/damping_params",
+    "silhouette": 0.2773069581720111,
+    "n_noise": 0,
+    "n_clusters": 432
+  }
+}

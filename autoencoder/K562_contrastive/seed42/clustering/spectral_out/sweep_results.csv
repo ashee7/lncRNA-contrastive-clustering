@@ -1,0 +1,13 @@
+params,dir,silhouette,n_noise,n_clusters
+"{'n_clusters': 2, 'assign_labels': 'kmeans'}",contrastive_out2/clustering/spectral_out/sweep/n_clusters=2_assign_labels=kmeans,0.03341917100024593,0,2
+"{'n_clusters': 2, 'assign_labels': 'discretize'}",contrastive_out2/clustering/spectral_out/sweep/n_clusters=2_assign_labels=discretize,0.03279477793050616,0,2
+"{'n_clusters': 8, 'assign_labels': 'kmeans'}",contrastive_out2/clustering/spectral_out/sweep/n_clusters=8_assign_labels=kmeans,0.022674172548378554,0,8
+"{'n_clusters': 8, 'assign_labels': 'discretize'}",contrastive_out2/clustering/spectral_out/sweep/n_clusters=8_assign_labels=discretize,0.021866639897045567,0,8
+"{'n_clusters': 4, 'assign_labels': 'discretize'}",contrastive_out2/clustering/spectral_out/sweep/n_clusters=4_assign_labels=discretize,0.013438692466786377,0,4
+"{'n_clusters': 5, 'assign_labels': 'discretize'}",contrastive_out2/clustering/spectral_out/sweep/n_clusters=5_assign_labels=discretize,0.008112761869414863,0,5
+"{'n_clusters': 3, 'assign_labels': 'discretize'}",contrastive_out2/clustering/spectral_out/sweep/n_clusters=3_assign_labels=discretize,0.008100707652994954,0,3
+"{'n_clusters': 3, 'assign_labels': 'kmeans'}",contrastive_out2/clustering/spectral_out/sweep/n_clusters=3_assign_labels=kmeans,0.0077611252230158165,0,3
+"{'n_clusters': 6, 'assign_labels': 'discretize'}",contrastive_out2/clustering/spectral_out/sweep/n_clusters=6_assign_labels=discretize,0.006144739745907839,0,6
+"{'n_clusters': 4, 'assign_labels': 'kmeans'}",contrastive_out2/clustering/spectral_out/sweep/n_clusters=4_assign_labels=kmeans,0.004108345247780305,0,4
+"{'n_clusters': 5, 'assign_labels': 'kmeans'}",contrastive_out2/clustering/spectral_out/sweep/n_clusters=5_assign_labels=kmeans,-0.004002346815119772,0,5
+"{'n_clusters': 6, 'assign_labels': 'kmeans'}",contrastive_out2/clustering/spectral_out/sweep/n_clusters=6_assign_labels=kmeans,-0.007655892757750971,0,6

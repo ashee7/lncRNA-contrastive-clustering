@@ -1,0 +1,141 @@
+{
+  "mode": "sweep",
+  "outdir": "contrastive_out2/clustering/kmeans_out",
+  "best": {
+    "params": {
+      "n_clusters": 10
+    },
+    "dir": "contrastive_out2/clustering/kmeans_out/sweep/n_clusters=10",
+    "silhouette": 0.03474487162079189,
+    "n_noise": 0,
+    "n_clusters": 10
+  }
+}
+{
+  "mode": "single",
+  "outdir": "contrastive_out2/clustering/dbscan_out",
+  "metrics": {
+    "silhouette": 0.08446881838491949,
+    "n_clusters": 3,
+    "n_total": 5671,
+    "n_noise": 108,
+    "cluster_size_stats_nonnoise": {
+      "min": 5,
+      "max": 5550,
+      "mean": 1854.3333333333333,
+      "median": 8.0
+    },
+    "sizes_csv": "contrastive_out2/clustering/dbscan_out/cluster_sizes.csv"
+  }
+}
+{
+  "mode": "sweep",
+  "outdir": "contrastive_out2/clustering/bisecting_kmeans_out",
+  "best": {
+    "params": {
+      "n_clusters": 2
+    },
+    "dir": "contrastive_out2/clustering/bisecting_kmeans_out/sweep/n_clusters=2",
+    "silhouette": 0.036150778804676945,
+    "n_noise": 0,
+    "n_clusters": 2
+  }
+}
+{
+  "mode": "sweep",
+  "outdir": "contrastive_out2/clustering/gmm_out",
+  "best": {
+    "params": {
+      "n_components": 2,
+      "covariance_type": "diag"
+    },
+    "dir": "contrastive_out2/clustering/gmm_out/sweep/n_components=2_covariance_type=diag",
+    "silhouette": 0.039174703925904504,
+    "n_noise": 0,
+    "n_clusters": 2
+  }
+}
+{
+  "mode": "sweep",
+  "outdir": "contrastive_out2/clustering/optics_out",
+  "best": {
+    "params": {
+      "min_samples": 5,
+      "xi": 0.1,
+      "min_cluster_size": 0.02
+    },
+    "dir": "contrastive_out2/clustering/optics_out/sweep/min_samples=5_xi=0.1_min_cluster_size=0.02",
+    "silhouette": 0.6327200241565399,
+    "n_noise": 5323,
+    "n_clusters": 3
+  }
+}
+{
+  "mode": "sweep",
+  "outdir": "contrastive_out2/clustering/spectral_out",
+  "best": {
+    "params": {
+      "n_clusters": 2,
+      "assign_labels": "kmeans"
+    },
+    "dir": "contrastive_out2/clustering/spectral_out/sweep/n_clusters=2_assign_labels=kmeans",
+    "silhouette": 0.03341917100024593,
+    "n_noise": 0,
+    "n_clusters": 2
+  }
+}
+{
+  "mode": "sweep",
+  "outdir": "contrastive_out2/clustering/agglomerative_out",
+  "best": {
+    "params": {
+      "n_clusters": 2,
+      "linkage": "single"
+    },
+    "dir": "contrastive_out2/clustering/agglomerative_out/sweep/n_clusters=2_linkage=single",
+    "silhouette": 0.06641534608731209,
+    "n_noise": 0,
+    "n_clusters": 2
+  }
+}
+{
+  "mode": "sweep",
+  "outdir": "contrastive_out2/clustering/ward_out",
+  "best": {
+    "params": {
+      "n_clusters": 8
+    },
+    "dir": "contrastive_out2/clustering/ward_out/sweep/n_clusters=8",
+    "silhouette": -0.005226374440242175,
+    "n_noise": 0,
+    "n_clusters": 8
+  }
+}
+{
+  "mode": "sweep",
+  "outdir": "contrastive_out2/clustering/meanshift_out",
+  "best": {
+    "params": {
+      "bandwidth": 0.5
+    },
+    "dir": "contrastive_out2/clustering/meanshift_out/sweep/bandwidth=0.5",
+    "silhouette": 0.24210564634577028,
+    "n_noise": 0,
+    "n_clusters": 2474
+  }
+}
+{
+  "mode": "sweep",
+  "outdir": "contrastive_out2/clustering/birch_out",
+  "best": {
+    "params": {
+      "n_clusters": null,
+      "threshold": 0.5,
+      "branching_factor": 50
+    },
+    "dir": "contrastive_out2/clustering/birch_out/sweep/n_clusters=None_threshold=0.5_branching_factor=50",
+    "silhouette": 0.19956567741256026,
+    "n_noise": 0,
+    "n_clusters": 1636
+  }
+}

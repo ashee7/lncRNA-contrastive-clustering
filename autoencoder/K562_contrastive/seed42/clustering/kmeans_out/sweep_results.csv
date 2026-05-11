@@ -1,0 +1,8 @@
+params,dir,silhouette,n_noise,n_clusters
+{'n_clusters': 10},contrastive_out2/clustering/kmeans_out/sweep/n_clusters=10,0.03474487162079189,0,10
+{'n_clusters': 2},contrastive_out2/clustering/kmeans_out/sweep/n_clusters=2,0.029506760937441028,0,2
+{'n_clusters': 4},contrastive_out2/clustering/kmeans_out/sweep/n_clusters=4,0.028359473071815904,0,4
+{'n_clusters': 3},contrastive_out2/clustering/kmeans_out/sweep/n_clusters=3,0.026729177840312316,0,3
+{'n_clusters': 5},contrastive_out2/clustering/kmeans_out/sweep/n_clusters=5,0.02225893373652195,0,5
+{'n_clusters': 6},contrastive_out2/clustering/kmeans_out/sweep/n_clusters=6,0.021689079022522116,0,6
+{'n_clusters': 8},contrastive_out2/clustering/kmeans_out/sweep/n_clusters=8,0.020042698078185546,0,8

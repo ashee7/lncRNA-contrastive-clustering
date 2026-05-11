@@ -1,0 +1,13 @@
+{
+  "silhouette": 0.40716872974798523,
+  "n_clusters": 426,
+  "n_total": 6057,
+  "n_noise": 0,
+  "cluster_size_stats_nonnoise": {
+    "min": 2,
+    "max": 73,
+    "mean": 14.21830985915493,
+    "median": 11.0
+  },
+  "sizes_csv": "HepG2_contrastive/unique-sweep-9/clustering/affinity_propagation_out/best/cluster_sizes.csv"
+}

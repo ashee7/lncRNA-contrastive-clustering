@@ -1,0 +1,62 @@
+seed: 12
+device: cuda
+deterministic: true
+embeddings:
+  format: csv
+  path: data/embeddings_HepG2/HepG2/all.csv
+  id_column: 'Unnamed: 0'
+  features_start_col: null
+labels:
+  path: data/labels_HepG2/host_genes/HepG2_tids.tsv
+  format: tsv
+  id_column: transcript_id
+  label_column: label
+  exclude_labels: []
+splits:
+  path: data/HepG2_splits.csv
+  format: csv
+  id_column: transcript_id
+  split_column: split
+  train_value: train
+  val_value: val
+  test_value: test
+input_dim: null
+hidden_dim: 1024
+projection_dim: 256
+dropout: 0.03199286533179198
+batch_size: 512
+epochs: 100
+learning_rate: 0.0018002911497478455
+weight_decay: 9.433621802393608e-06
+temperature: 0.12120684245796264
+log_every: 5
+positive_fallback: noise
+noise_std: 0.027239546427432745
+recall_k:
+- 5
+- 10
+out_dir: HepG2_contrastive/lemon-sweep-20
+save_refined_embeddings: true
+save_projected_embeddings: false
+warmup_epochs: 0
+warmup_start_lr: 1e-7
+min_lr: 1e-6
+early_stopping:
+  enabled: true
+  patience: 10
+  min_delta: 0.001
+  mode: max
+  monitor: val_top1_acc
+wandb:
+  enabled: true
+  project: lncRNA-contrastive
+  entity: null
+  run_name: null
+  tags:
+  - supcon
+  - rinalmo
+  - HepG2
+  notes: SupCon training with warmup cosine + retrieval metrics
+wandb_watch: false
+wandb_log_artifacts: true
+wandb_make_outdir_unique: true

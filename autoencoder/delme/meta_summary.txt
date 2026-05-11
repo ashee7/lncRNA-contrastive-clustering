@@ -1,0 +1,17 @@
+Mode: explicit CSV comparison (--compare-csvs)
+CSV files:
+  clustering/affinity_propagation_out: contrastive_out1/clustering/affinity_propagation_out/best/cluster_labels.csv
+  clustering/affinity_propagation_out#2: contrastive_out2/clustering/affinity_propagation_out/best/cluster_labels.csv
+  clustering/affinity_propagation_out#3: contrastive_out3/clustering/affinity_propagation_out/best/cluster_labels.csv
+  clustering/affinity_propagation_out#4: RESULTS/K562/clustering/affinity_propagation_out/best/cluster_labels.csv
+Runs discovered (4): clustering/affinity_propagation_out, clustering/affinity_propagation_out#2, clustering/affinity_propagation_out#3, clustering/affinity_propagation_out#4
+Note: Items with cluster label -1 were excluded prior to comparison.
+Output files:
+ - kmeans_out/pairwise_ari_matrix.csv
+ - kmeans_out/pairwise_ari_long.csv
+
+Transcript counts per run (after excluding -1):
+  clustering/affinity_propagation_out: 5671
+  clustering/affinity_propagation_out#2: 5671
+  clustering/affinity_propagation_out#3: 5671
+  clustering/affinity_propagation_out#4: 5671

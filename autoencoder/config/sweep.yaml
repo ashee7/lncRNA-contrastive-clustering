@@ -1,0 +1,56 @@
+program: scripts/cl_model_v2.py 
+command:
+  - python
+  - ${program}
+  - --config
+  - config/config_v2.yaml
+  - --sweep
+method: bayes
+metric:
+  name: val/top1_acc
+  goal: maximize
+
+parameters:
+  learning_rate:
+    distribution: log_uniform_values
+    min: 5e-5
+    max: 2e-3
+
+  weight_decay:
+    distribution: log_uniform_values
+    min: 1e-6
+    max: 5e-2
+
+  temperature:
+    distribution: uniform
+    min: 0.05
+    max: 0.3
+
+  dropout:
+    distribution: uniform
+    min: 0.0
+    max: 0.4
+
+  projection_dim:
+    values: [64, 128, 256]
+
+  hidden_dim:
+    values: [256, 512, 1024]
+
+  batch_size:
+    values: [128, 256, 512]
+
+  warmup_epochs:
+    values: [0, 5, 10]
+
+  noise_std:
+    distribution: uniform
+    min: 0.0
+    max: 0.05
+
+  early_stopping.enabled:
+    values: [true]
+  early_stopping.monitor:
+    values: ["val_top1_acc"]
+  early_stopping.patience:
+    values: [5, 10, 15]

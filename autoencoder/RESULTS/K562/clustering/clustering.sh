@@ -1,0 +1,1 @@
+python scripts/scripts/clustering_suite/cluster_suite.py --features_csv RESULTS/K562/K562/embeddings_4096_orig/all_latent.csv --outdir RESULTS/K562/clustering/affinity_propagation_out --algo affinity_propagation --sweep --no_standardize

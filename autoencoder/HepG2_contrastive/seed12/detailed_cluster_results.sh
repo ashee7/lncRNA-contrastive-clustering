@@ -1,0 +1,1 @@
+python scripts/get_detailed_results.py --clusters HepG2_contrastive/seed12/clustering/affinity_propagation_out/best/cluster_labels.csv --table ../data/RBPs/ENCORE/peak_mapping/mapped_peaks_GENCODE.v45/HepG2_peaks_list_ENCORE.non_coding.txt --out HepG2_contrastive/seed12/clustering/affinity_propagation_out/best/detailed_cluster_labels.csv

@@ -1,0 +1,5 @@
+{
+  "n_clusters": null,
+  "threshold": 0.8,
+  "branching_factor": 25
+}

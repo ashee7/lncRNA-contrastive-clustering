@@ -1,0 +1,5 @@
+params,dir,silhouette,n_noise,n_clusters
+"{'damping': 0.8, 'preference': None}",contrastive_out2/clustering/affinity_propagation_out/sweep/damping=0.8_preference=None,0.25477263319667687,0,449
+"{'damping': 0.9, 'preference': None}",contrastive_out2/clustering/affinity_propagation_out/sweep/damping=0.9_preference=None,0.25385080353794875,0,448
+"{'damping': 0.6, 'preference': None}",contrastive_out2/clustering/affinity_propagation_out/sweep/damping=0.6_preference=None,0.25350944823153326,0,450
+"{'damping': 0.7, 'preference': None}",contrastive_out2/clustering/affinity_propagation_out/sweep/damping=0.7_preference=None,0.2523574468829271,0,451

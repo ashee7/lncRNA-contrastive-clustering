@@ -1,0 +1,7 @@
+,clustering/affinity_propagation_out,clustering/affinity_propagation_out#2,clustering/affinity_propagation_out#3,clustering/affinity_propagation_out#4,clustering/affinity_propagation_out#5,clustering/affinity_propagation_out#6
+clustering/affinity_propagation_out,1.000000,0.830362,0.841001,0.620779,0.637480,0.628628
+clustering/affinity_propagation_out#2,0.830362,1.000000,0.822423,0.615700,0.627880,0.620961
+clustering/affinity_propagation_out#3,0.841001,0.822423,1.000000,0.617999,0.643971,0.629860
+clustering/affinity_propagation_out#4,0.620779,0.615700,0.617999,1.000000,0.787481,0.815084
+clustering/affinity_propagation_out#5,0.637480,0.627880,0.643971,0.787481,1.000000,0.773389
+clustering/affinity_propagation_out#6,0.628628,0.620961,0.629860,0.815084,0.773389,1.000000

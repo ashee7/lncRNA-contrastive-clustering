@@ -1,0 +1,5 @@
+{
+  "min_samples": 10,
+  "xi": 0.05,
+  "min_cluster_size": null
+}

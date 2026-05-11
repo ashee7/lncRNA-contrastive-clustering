@@ -1,0 +1,4 @@
+seed_a,seed_b,n_shared,ari
+clustering/affinity_propagation_out,clustering/affinity_propagation_out#2,6057,0.830362
+clustering/affinity_propagation_out,clustering/affinity_propagation_out#3,6057,0.822423
+clustering/affinity_propagation_out#2,clustering/affinity_propagation_out#3,6057,0.841001

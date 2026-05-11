@@ -1,0 +1,16 @@
+seed_a,seed_b,n_shared,ari
+clustering/affinity_propagation_out,clustering/affinity_propagation_out#2,6057,0.830362
+clustering/affinity_propagation_out,clustering/affinity_propagation_out#3,6057,0.841001
+clustering/affinity_propagation_out,clustering/affinity_propagation_out#4,3191,0.620779
+clustering/affinity_propagation_out,clustering/affinity_propagation_out#5,3191,0.637480
+clustering/affinity_propagation_out,clustering/affinity_propagation_out#6,3191,0.628628
+clustering/affinity_propagation_out#2,clustering/affinity_propagation_out#3,6057,0.822423
+clustering/affinity_propagation_out#2,clustering/affinity_propagation_out#4,3191,0.615700
+clustering/affinity_propagation_out#2,clustering/affinity_propagation_out#5,3191,0.627880
+clustering/affinity_propagation_out#2,clustering/affinity_propagation_out#6,3191,0.620961
+clustering/affinity_propagation_out#3,clustering/affinity_propagation_out#4,3191,0.617999
+clustering/affinity_propagation_out#3,clustering/affinity_propagation_out#5,3191,0.643971
+clustering/affinity_propagation_out#3,clustering/affinity_propagation_out#6,3191,0.629860
+clustering/affinity_propagation_out#4,clustering/affinity_propagation_out#5,5671,0.787481
+clustering/affinity_propagation_out#4,clustering/affinity_propagation_out#6,5671,0.815084
+clustering/affinity_propagation_out#5,clustering/affinity_propagation_out#6,5671,0.773389

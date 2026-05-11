@@ -1,0 +1,5 @@
+params,dir,silhouette,n_noise,n_clusters
+{'bandwidth': 0.5},contrastive_out2/clustering/meanshift_out/sweep/bandwidth=0.5,0.24210564634577028,0,2474
+{'bandwidth': None},contrastive_out2/clustering/meanshift_out/sweep/bandwidth=None,,0,1
+{'bandwidth': 1.0},contrastive_out2/clustering/meanshift_out/sweep/bandwidth=1.0,,0,1
+{'bandwidth': 2.0},contrastive_out2/clustering/meanshift_out/sweep/bandwidth=2.0,,0,1

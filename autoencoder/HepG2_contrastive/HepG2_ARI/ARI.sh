@@ -1,0 +1,1 @@
+python scripts/scripts/ARI.py --compare-csvs HepG2_contrastive/unique-sweep-9/clustering/affinity_propagation_out/best/cluster_labels.csv HepG2_contrastive/genuine-darling-5/clustering/affinity_propagation_out/best/cluster_labels.csv HepG2_contrastive/beautiful-darling-4/clustering/affinity_propagation_out/best/cluster_labels.csv

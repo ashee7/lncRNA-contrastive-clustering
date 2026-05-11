@@ -1,0 +1,13 @@
+{
+  "silhouette": 0.41253186910288638,
+  "n_clusters": 445,
+  "n_total": 6057,
+  "n_noise": 0,
+  "cluster_size_stats_nonnoise": {
+    "min": 1,
+    "max": 68,
+    "mean": 13.61123595505618,
+    "median": 10.0
+  },
+  "sizes_csv": "HepG2_contrastive/genuine-darling-5/clustering/affinity_propagation_out/best/cluster_sizes.csv"
+}

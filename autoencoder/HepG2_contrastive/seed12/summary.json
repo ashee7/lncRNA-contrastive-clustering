@@ -1,0 +1,33 @@
+{
+  "best": {
+    "epoch": 26,
+    "monitor": "val_top1_acc",
+    "value": 0.7288135886192322
+  },
+  "best_metrics": {
+    "train": {
+      "loss": 0.08454924392880815,
+      "pos_sim": 0.8230603752714215,
+      "neg_sim_all": -0.004168205337147369,
+      "gap": 0.8272285806085689,
+      "top1_acc": 1.0,
+      "denom_retrieval": 4262.0,
+      "recall@5": 1.0,
+      "recall@10": 1.0
+    },
+    "val": {
+      "top1_acc": 0.7288135886192322,
+      "denom_retrieval": 1180.0,
+      "recall@5": 0.7474576234817505,
+      "recall@10": 0.7576271295547485
+    },
+    "test": {
+      "top1_acc": 0.7154471278190613,
+      "denom_retrieval": 615.0,
+      "recall@5": 0.7495934963226318,
+      "recall@10": 0.7642276287078857
+    }
+  },
+  "final_epoch": 41,
+  "labels_missing_fraction": 0.0
+}
