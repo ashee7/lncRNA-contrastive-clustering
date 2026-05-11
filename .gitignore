@@ -1,0 +1,12 @@
+# Large generated files
+autoencoder/**/cosine_similarity_matrix.csv
+autoencoder/**/pair_features.csv
+autoencoder/**/refined_embeddings_all.csv
+
+# Optional large outputs
+*.h5
+*.pkl
+*.npy
+*.npz
+*.pt
+*.pth
